@@ -1,0 +1,27 @@
+{
+  "name": "ヘンシンシュウケイ｜返信票（出欠・希望）の回収と集計",
+  "short_name": "ヘンシンシュウケイ",
+  "description": "返信票：題名・締め切り・説明、質問（えらぶ1つ／えらぶ複数／数（参加人数など）／第1〜第3希望／自由記述）。入力：表で番号ごとに選択肢をタップ（紙の返信票を見ながら）。スマホで：保護者用のリンク（QR）を学級通信やメールで配る→番号・名前を",
+  "id": "/henshin-shuukei/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
